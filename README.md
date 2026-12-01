@@ -19,7 +19,7 @@ I got into AI through building, not just reading about it. Over the past year I'
 **Languages & backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,fastapi,django,nodejs,react,vite" alt="Languages and backend" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,django,react" alt="Languages and backend" />
 </p>
 
 **Databases**
@@ -42,7 +42,7 @@ I got into AI through building, not just reading about it. Over the past year I'
 **DevOps, cloud & tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,linux" alt="DevOps and tools" />
+  <img src="https://skillicons.dev/icons?i=aws,git,docker,kubernetes" alt="DevOps and tools" />
 </p>
 
 ## 🏅 Certifications
