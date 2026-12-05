@@ -16,10 +16,10 @@ I got into AI through building, not just reading about it. Over the past year I'
 
 ## 🛠️ Tech I work with
 
-**Languages & backend**
+**Languages, Libraries and Frameworks**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,django,react" alt="Languages and backend" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,django,react" alt="Languages, Libraries and Frameworks" />
 </p>
 
 **Databases**
@@ -47,7 +47,8 @@ I got into AI through building, not just reading about it. Over the past year I'
 
 ## 🏅 Certifications
 
-- ☁️ **AWS Certified Solutions Architect – Associate** (SAA-C03)
+- ☁️ **AWS Certified Solutions Architect – Associate** (SAA-C03) ([Verify](https://cp.certmetrics.com/amazon/en/public/verify/credential/24ed19994d7542b8bb60725f27e61478))
+- 🤖 **AWS Certified Machine Learning Engineer – Associate** (MLA-C02) ([Verify](https://cp.certmetrics.com/amazon/en/public/verify/credential/16670a1f7c6746ea9747d6a0e3ca4549))
 
 ## 📫 Get in touch
 
