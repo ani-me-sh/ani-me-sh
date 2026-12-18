@@ -9,9 +9,9 @@
 
 ## 👨‍💻 About me
 
-I'm a final-year Computer Engineering student who likes building software that actually works end to end: a clean API, a database that stays consistent, and logic I can explain line by line. Python is my main language, and most of what I build is a **Python backend** (FastAPI, REST, PostgreSQL) with an **AI component** on top.
+I'm a final-year Computer Engineering student who likes building software that works end to end with a clean API, a consistent database, and sound logic. Python is my main language, and most of what I build is a **Python/ Node backend** with an **AI component** on top.
 
-I got into AI through building, not just reading about it. Over the past year I've made agent workflows, retrieval (RAG) apps, a multimodal video search system and a full-stack app with a React front end. Along the way I've also picked up the engineering side: Docker, Kubernetes basics, Git workflows and AWS, where I hold the **Solutions Architect – Associate** certification.
+I got into AI through building and I've made agent workflows, retrieval (RAG) apps, a multimodal video search system and full-stack apps with React front end. Along the way I've also picked up the engineering side using Docker, Kubernetes basics, Git workflows and AWS, where I hold the **Solutions Architect – Associate** and **Machine Learning Engineer - Associate** certifications.
 
 
 ## 🛠️ Tech I work with
